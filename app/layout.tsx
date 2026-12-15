@@ -40,11 +40,6 @@ export const metadata: Metadata = {
       "Private one-to-one tuition and mentoring for children aged 5-14, daytime and after school, in Stockport and Cheshire.",
     images: ["/opengraph-image.png"],
   },
-  icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
 };
 
 export default function RootLayout({
