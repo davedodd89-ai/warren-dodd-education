@@ -1,4 +1,4 @@
-﻿import SiteHeader from "../SiteHeader";
+import SiteHeader from "../SiteHeader";
 
 export default function ContactPage() {
   const enquiryPrompts = [
@@ -166,7 +166,7 @@ export default function ContactPage() {
               <div className="mt-8 space-y-3 text-sm text-slate-700 sm:text-base">
                 <p>Daytime: home-educated and flexi-schooled children</p>
                 <p>After school: children in school</p>
-                <p>Children aged 8-11</p>
+                <p>Children aged 5-14</p>
                 <p>Stockport and Cheshire</p>
               </div>
             </div>
@@ -216,7 +216,7 @@ export default function ContactPage() {
               <div className="mt-8 space-y-3 text-sm text-slate-700 sm:text-base">
                 <p>Daytime: home-educated and flexi-schooled children</p>
                 <p>After school: children in school</p>
-                <p>Children aged 8-11</p>
+                <p>Children aged 5-14</p>
                 <p>Stockport and Cheshire</p>
               </div>
             </div>

@@ -54,8 +54,8 @@ export default function Page() {
     },
     {
       quote:
-        "From day one, our son felt that Mr Dodd was on his side, that they were a team, and this created a strong sense of mutual respect that has been invaluable.",
-      source: "Parent of boy aged 9",
+        "Very friendly and engaging with my son in Year 6, making sessions enjoyable rather than feeling like more school. It is still early days, but progress is already clearly visible, which is fantastic. I would highly recommend him.",
+      source: "Parent of boy in Year 6",
     },
     {
       quote:
@@ -162,7 +162,7 @@ export default function Page() {
               variants={itemVariant}
               className="text-xs uppercase tracking-[0.2em] text-slate-500 md:text-sm md:tracking-[0.22em]"
             >
-              Private one-to-one tuition for children aged 8-11 - daytime and
+              Private one-to-one tuition for children aged 5-14 - daytime and
               after school
             </motion.p>
 
@@ -397,6 +397,88 @@ export default function Page() {
             </div>
           </div>
         </motion.div>
+      </motion.section>
+
+      <motion.section
+        className="bg-[#12284C]"
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={sectionVariant}
+      >
+        <div className="mx-auto max-w-7xl px-5 py-12 md:px-10 md:py-16">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-3xl">
+              <p className="text-xs uppercase tracking-[0.22em] text-[#D8B35B] md:text-sm">
+                What families say
+              </p>
+              <h2
+                className={`${playfair.className} mt-3 text-3xl font-semibold leading-tight text-white md:text-5xl`}
+              >
+                Families speak about children feeling seen, trusted and more
+                confident.
+              </h2>
+            </div>
+
+            <Link
+              href="/testimonials"
+              className="inline-flex rounded-full border border-[#D8B35B]/60 bg-[#D8B35B]/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D8B35B]/20"
+            >
+              Read all reviews
+            </Link>
+          </div>
+
+          <motion.div
+            className="mt-8 grid gap-5 md:grid-cols-2"
+            variants={staggerParent}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.1 }}
+          >
+            {testimonialSnippets.map((item) => (
+              <motion.div
+                key={item.quote}
+                variants={itemVariant}
+                className="relative flex h-full flex-col justify-between rounded-[1.5rem] border-t-4 border-[#D8B35B] bg-white p-6 shadow-[0_16px_40px_rgba(0,0,0,0.25)] md:p-7"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`${playfair.className} absolute right-6 top-2 text-7xl leading-none text-[#D8B35B]/30`}
+                >
+                  ”
+                </span>
+
+                <p className="relative pr-8 text-base leading-7 text-slate-800 md:text-lg md:leading-8">
+                  “{item.quote}”
+                </p>
+
+                <p className="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-[#12284C]">
+                  {item.source}
+                </p>
+              </motion.div>
+            ))}
+          </motion.div>
+
+          <motion.div
+            className="mt-6 rounded-[1.6rem] border border-[#D8B35B]/50 bg-white/[0.06] p-6 md:p-8"
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+          >
+            <p className="text-xs uppercase tracking-[0.22em] text-[#D8B35B] md:text-sm">
+              Professional endorsement
+            </p>
+
+            <p className="mt-4 text-base leading-7 text-white md:text-xl md:leading-9">
+              “{featuredTestimonial.quote}”
+            </p>
+
+            <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-slate-300">
+              {featuredTestimonial.source}
+            </p>
+          </motion.div>
+        </div>
       </motion.section>
 
       <motion.section
@@ -776,89 +858,6 @@ export default function Page() {
         </div>
       </motion.section>
 
-      <motion.section
-        className="border-y border-slate-200 bg-white"
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, amount: 0.15 }}
-        variants={sectionVariant}
-      >
-        <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-12">
-          <motion.div
-            className="rounded-[1.6rem] border border-[#D8B35B]/40 bg-[#FBFBF9] p-6 shadow-sm md:p-8"
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-          >
-            <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-              Professional endorsement
-            </p>
-
-            <p className="mt-4 text-base leading-7 text-slate-800 md:text-xl md:leading-9">
-              “{featuredTestimonial.quote}”
-            </p>
-
-            <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#12284C] md:text-xs">
-              {featuredTestimonial.source}
-            </p>
-          </motion.div>
-
-          <div className="mt-10 flex items-end justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-                What families say
-              </p>
-              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#12284C] md:text-3xl">
-                Families speak about children feeling seen, trusted and more
-                confident.
-              </h2>
-            </div>
-
-            <div className="hidden md:block">
-              <Link
-                href="/testimonials"
-                className="text-sm font-semibold text-[#12284C] underline underline-offset-4"
-              >
-                Read more
-              </Link>
-            </div>
-          </div>
-
-          <motion.div
-            className="mt-6 grid gap-4 md:grid-cols-2"
-            variants={staggerParent}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.15 }}
-          >
-            {testimonialSnippets.map((item) => (
-              <motion.div
-                key={item.quote}
-                variants={itemVariant}
-                className="flex h-full flex-col justify-between rounded-[1.5rem] border border-slate-200 bg-[#FBFBF9] p-5 shadow-sm"
-              >
-                <p className="text-sm leading-6 text-slate-800 md:text-base md:leading-7">
-                  “{item.quote}”
-                </p>
-
-                <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500 md:text-xs">
-                  {item.source}
-                </p>
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <div className="mt-5 md:hidden">
-            <Link
-              href="/testimonials"
-              className="text-sm font-semibold text-[#12284C] underline underline-offset-4"
-            >
-              Read more
-            </Link>
-          </div>
-        </div>
-      </motion.section>
 
       <motion.section
         className="border-y border-slate-200 bg-[#F7F7F4]"
