@@ -9,6 +9,17 @@ body {
   background: #f7f7f4;
   color: #0f172a;
 }
+
+/* Lighter, more elegant headings */
+h1,
+h2 {
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-weight: 500;
+}
 @keyframes logoFloat {
   0% {
     transform: translateY(0px) rotateX(0deg) rotateY(0deg);

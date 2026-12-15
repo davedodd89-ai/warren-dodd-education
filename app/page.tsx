@@ -1,15 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Playfair_Display } from "next/font/google";
 import { motion } from "framer-motion";
 import SiteHeader from "./SiteHeader";
 import { areas } from "./tutor/areas";
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-});
 
 const sectionVariant = {
   hidden: { opacity: 0, y: 24 },
@@ -169,7 +163,7 @@ export default function Page() {
 
             <motion.h1
               variants={itemVariant}
-              className={`${playfair.className} mt-3 max-w-4xl text-[2.25rem] font-semibold leading-[1.02] tracking-[0em] text-[#12284C] sm:text-[2.85rem] md:mt-4 md:text-[3.45rem] lg:max-w-[16ch] lg:text-[3.85rem]`}
+              className={`mt-3 max-w-4xl text-[2.25rem] font-semibold leading-[1.02] tracking-[0em] text-[#12284C] sm:text-[2.85rem] md:mt-4 md:text-[3.45rem] lg:max-w-[16ch] lg:text-[3.85rem]`}
             >
               Some children do not need more pressure. They need someone who
               actually sees them.
@@ -448,7 +442,7 @@ export default function Page() {
                 What families say
               </p>
               <h2
-                className={`${playfair.className} mt-3 text-3xl font-semibold leading-tight text-white md:text-5xl`}
+                className={`mt-3 text-3xl font-semibold leading-tight text-white md:text-5xl`}
               >
                 Families speak about children feeling seen, trusted and more
                 confident.
@@ -478,7 +472,7 @@ export default function Page() {
               >
                 <span
                   aria-hidden="true"
-                  className={`${playfair.className} absolute right-6 top-2 text-7xl leading-none text-[#D8B35B]/30`}
+                  className={`absolute right-6 top-2 text-7xl leading-none text-[#D8B35B]/30`}
                 >
                   ”
                 </span>
