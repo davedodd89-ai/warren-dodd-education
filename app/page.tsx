@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Playfair_Display } from "next/font/google";
 import { motion } from "framer-motion";
 import SiteHeader from "./SiteHeader";
+import { areas } from "./tutor/areas";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -1079,16 +1080,21 @@ export default function Page() {
           </p>
 
           <div className="mt-6 flex flex-wrap gap-2.5">
-            {["Stockport", "Wilmslow", "Alderley Edge", "Poynton", "Cheshire"].map(
-              (town) => (
-                <span
-                  key={town}
-                  className="rounded-full border border-[#D8B35B]/50 bg-[#FBFBF9] px-4 py-2 text-sm font-medium text-[#12284C]"
-                >
-                  {town}
-                </span>
-              ),
-            )}
+            {areas.map((area) => (
+              <Link
+                key={area.slug}
+                href={`/tutor/${area.slug}`}
+                className="rounded-full border border-[#D8B35B]/50 bg-[#FBFBF9] px-4 py-2 text-sm font-medium text-[#12284C] transition hover:bg-white"
+              >
+                Tutor in {area.name}
+              </Link>
+            ))}
+            <Link
+              href="/home-education"
+              className="rounded-full bg-[#12284C] px-4 py-2 text-sm font-medium text-white"
+            >
+              Home education support
+            </Link>
           </div>
         </div>
       </section>

@@ -1,4 +1,4 @@
-﻿﻿"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -6,6 +6,7 @@ import { useState } from "react";
 
 const navItems = [
   { label: "Who is this for?", href: "/why" },
+  { label: "Home Education", href: "/home-education" },
   { label: "Our Approach", href: "/approach" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Support for Schools", href: "/schools" },
