@@ -40,6 +40,42 @@ export default function SchoolsPage() {
     "Strengthening teacher confidence around pupils who are disengaged or hard to reach",
   ];
 
+  const universitySessions = [
+    "Guest lectures and seminars for PGCE, School Direct and SCITT trainees",
+    "Understanding behaviour through a relational, psychology-informed lens",
+    "Humiliation-free responses to behaviour",
+    "Boys, masculinity and engagement in the classroom",
+    "Building relationships, routines and classroom presence from day one",
+    "Training for school-based mentors supporting trainee teachers",
+  ];
+
+  const standOutModules = [
+    {
+      title: "Job interview preparation",
+      text: "Interview questions, what headteachers look for, and preparing a strong interview lesson so you stand out.",
+    },
+    {
+      title: "Lesson observation preparation",
+      text: "Planning, delivering and reflecting on observed lessons with confidence, with honest feedback from a Teaching and Learning Coach.",
+    },
+    {
+      title: "Tone of voice",
+      text: "Using your voice with intention: calm authority, warmth and clarity that children want to listen to.",
+    },
+    {
+      title: "Behaviour management",
+      text: "Clear routines, humiliation-free responses and knowing what to do when a child is struggling in front of you.",
+    },
+    {
+      title: "Relationship-led teaching",
+      text: "Building trust and mutual respect from day one, especially with boys and harder-to-reach pupils.",
+    },
+    {
+      title: "Pace",
+      text: "Keeping lessons moving with purpose, so children stay engaged and learning does not stall.",
+    },
+  ];
+
   const staffReflections = [
     "This was one of the most insightful and up-to-date reflections of the world boys are growing up in.",
     "This has opened my eyes and made me reflect deeply on my practice.",
@@ -60,7 +96,8 @@ export default function SchoolsPage() {
           </p>
 
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#12284C] md:text-6xl">
-            Training, coaching and behaviour support for schools.
+            Training, coaching and behaviour support for schools and teacher
+            training.
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700 md:text-xl md:leading-9">
@@ -75,14 +112,33 @@ export default function SchoolsPage() {
             approaches shape children&apos;s behaviour, confidence and engagement.
           </p>
 
-          <div className="mt-7 rounded-[1.6rem] border border-[#D8B35B]/40 bg-white p-5 shadow-sm md:p-6">
+          <div className="mt-7 rounded-[1.6rem] bg-[#12284C] p-6 text-white shadow-sm md:p-8">
+            <p className="inline-block border-l-4 border-[#D8B35B] bg-[#F3E7C6] px-4 py-2 text-sm font-semibold uppercase tracking-[0.16em] text-[#12284C]">
+              Specialism: boys &amp; behaviour
+            </p>
+
+            <p className="mt-4 max-w-3xl text-xl leading-8 md:text-2xl md:leading-9">
+              Understanding boys, masculinity and{" "}
+              <span className="text-[#D8B35B]">the why behind behaviour.</span>
+            </p>
+
+            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-200 md:text-lg md:leading-8">
+              Why boys disengage, how the world they are growing up in shapes
+              them, and how adults can respond in ways that build trust and
+              mutual respect, drawing on psychology, research and current
+              classroom practice.
+            </p>
+          </div>
+
+          <div className="mt-5 rounded-[1.6rem] border border-[#D8B35B]/40 bg-white p-5 shadow-sm md:p-6">
             <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
               The focus
             </p>
 
             <p className="mt-3 max-w-3xl text-xl font-semibold leading-8 text-[#12284C] md:text-2xl md:leading-9">
-              Helping staff move from knowing what they should do, to feeling
-              clear about how to do it tomorrow morning.
+              Behind every behaviour there&apos;s a why. Helping staff and
+              trainees understand it, and feel clear about what to do tomorrow
+              morning.
             </p>
           </div>
 
@@ -292,6 +348,88 @@ export default function SchoolsPage() {
                   ))}
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="teacher-training"
+          className="scroll-mt-32 mt-14 rounded-[2rem] border border-[#D8B35B]/50 bg-white p-7 shadow-sm md:p-10"
+        >
+          <p className="inline-block border-l-4 border-[#D8B35B] bg-[#F3E7C6] px-4 py-2 text-sm font-semibold uppercase tracking-[0.16em] text-[#12284C]">
+            Universities &amp; initial teacher training
+          </p>
+
+          <h2 className="mt-5 max-w-4xl text-3xl leading-tight text-[#12284C] md:text-4xl">
+            Preparing trainee teachers to understand{" "}
+            <span className="text-[#B08A33]">the why behind behaviour.</span>
+          </h2>
+
+          <div className="mt-6 grid gap-8 lg:grid-cols-[1.1fr_1fr]">
+            <div className="space-y-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+              <p>
+                Sessions for universities, PGCE and School Direct programmes and
+                SCITT providers, bringing current classroom practice into
+                teacher training.
+              </p>
+              <p>
+                The focus is helping trainees connect psychology, relationships
+                and practical strategies, so they feel ready for the moment a
+                child is struggling in front of them, not just familiar with the
+                behaviour policy.
+              </p>
+              <p>
+                Delivered by a current primary teacher and Teaching and Learning
+                Coach with a psychology degree, so trainees hear from someone
+                who is in the classroom now.
+              </p>
+              <a
+                href="#contact"
+                className="inline-flex rounded-full bg-[#12284C] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0B1B35]"
+              >
+                Enquire about teacher training sessions
+              </a>
+            </div>
+
+            <div className="rounded-[1.6rem] bg-[#12284C] p-6 text-white md:p-8">
+              <h3 className="text-xl font-medium md:text-2xl">Sessions can include</h3>
+              <div className="mt-5 grid gap-3">
+                {universitySessions.map((item) => (
+                  <div
+                    key={item}
+                    className="flex gap-3 rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-sm leading-6 md:text-base"
+                  >
+                    <span className="text-[#D8B35B]">✓</span>
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-10 rounded-[1.6rem] border border-[#D8B35B]/40 bg-[#FBFBF9] p-6 md:p-8">
+            <p className="text-sm uppercase tracking-[0.18em] text-[#9A7425]">
+              Supplementary course for trainee and early-career teachers
+            </p>
+            <h3 className="mt-3 text-2xl leading-tight text-[#12284C] md:text-3xl">
+              Stand out from the crowd.
+            </h3>
+            <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+              Practical sessions that sit alongside teacher training: preparing
+              for job interviews and lesson observations, and building the
+              classroom skills that make the biggest difference but are often
+              hardest to learn from a textbook.
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {standOutModules.map((m) => (
+                <div
+                  key={m.title}
+                  className="rounded-2xl border-t-4 border-[#D8B35B] bg-white p-5 shadow-sm"
+                >
+                  <p className="text-lg font-medium text-[#12284C]">{m.title}</p>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">{m.text}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>

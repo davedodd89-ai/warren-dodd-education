@@ -153,13 +153,32 @@ export default function Page() {
             initial="hidden"
             animate="show"
           >
-            <motion.p
-              variants={itemVariant}
-              className="text-xs uppercase tracking-[0.2em] text-slate-500 md:text-sm md:tracking-[0.22em]"
-            >
-              Private one-to-one tuition and mentoring for children aged 5-14 - daytime and
-              after school
-            </motion.p>
+            <motion.div variants={itemVariant}>
+              <p className="inline-block border-l-4 border-[#D8B35B] bg-[#F3E7C6] px-4 py-2.5 text-sm font-semibold uppercase tracking-[0.16em] text-[#12284C] shadow-sm md:px-5 md:py-3 md:text-base">
+                Private one-to-one tuition &amp; mentoring
+              </p>
+              <div className="mt-4 grid max-w-2xl gap-3 sm:grid-cols-2">
+                <div className="rounded-2xl border border-[#D8B35B]/50 bg-white px-4 py-3 shadow-sm">
+                  <p className="text-base font-semibold text-[#12284C] md:text-lg">
+                    Daytime sessions
+                  </p>
+                  <p className="mt-0.5 text-sm leading-6 text-slate-600">
+                    For home-educated and flexi-schooled children
+                  </p>
+                </div>
+                <div className="rounded-2xl border border-[#D8B35B]/50 bg-white px-4 py-3 shadow-sm">
+                  <p className="text-base font-semibold text-[#12284C] md:text-lg">
+                    After-school sessions
+                  </p>
+                  <p className="mt-0.5 text-sm leading-6 text-slate-600">
+                    For children in school
+                  </p>
+                </div>
+              </div>
+              <p className="mt-3 text-xs uppercase tracking-[0.2em] text-slate-500 md:text-sm md:tracking-[0.22em]">
+                Children aged 5-14 · Stockport and Cheshire
+              </p>
+            </motion.div>
 
             <motion.h1
               variants={itemVariant}
