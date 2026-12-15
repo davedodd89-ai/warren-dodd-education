@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import SiteHeader from "../SiteHeader";
 
 export default function WhyPage() {
@@ -81,7 +81,7 @@ export default function WhyPage() {
                 </span>{" "}
                 where children learn through{" "}
                 <span className="font-semibold text-[#12284C]">
-                  one-to-one tuition shaped around them
+                  one-to-one tuition and mentoring shaped around them
                 </span>
                 . It brings structure, routine and focused learning time,
                 without losing the flexibility and individuality that home

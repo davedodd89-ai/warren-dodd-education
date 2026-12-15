@@ -77,7 +77,7 @@ export default function Page() {
     },
     {
       title: "2. Initial consultation",
-      text: "We arrange a free home visit, video call or phone consultation to talk about your child, their needs and whether one-to-one tuition feels like the right fit.",
+      text: "We arrange a free home visit, video call or phone consultation to talk about your child, their needs and whether one-to-one tuition and mentoring feels like the right fit.",
     },
     {
       title: "3. First session",
@@ -162,7 +162,7 @@ export default function Page() {
               variants={itemVariant}
               className="text-xs uppercase tracking-[0.2em] text-slate-500 md:text-sm md:tracking-[0.22em]"
             >
-              Private one-to-one tuition for children aged 5-14 - daytime and
+              Private one-to-one tuition and mentoring for children aged 5-14 - daytime and
               after school
             </motion.p>
 
@@ -178,7 +178,7 @@ export default function Page() {
               variants={itemVariant}
               className="mt-5 max-w-3xl text-lg font-medium leading-8 text-[#12284C] md:text-xl md:leading-9"
             >
-              Private one-to-one tuition led by a current primary teacher,
+              Private one-to-one tuition and mentoring led by a current primary teacher,
               Teaching and Learning Coach and psychology graduate - someone who
               understands how children think, learn and what helps them engage.
             </motion.p>
@@ -332,7 +332,7 @@ export default function Page() {
         >
           <div className="rounded-[1.7rem] border border-[#D8B35B]/50 bg-[#FBFBF9] p-6 shadow-sm">
             <p className="text-xs uppercase tracking-[0.22em] text-slate-500">
-              Private tuition
+              Private tuition and mentoring
             </p>
 
             <h2 className="mt-3 text-[2rem] font-semibold leading-tight text-[#12284C]">

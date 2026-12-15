@@ -32,7 +32,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-            If you are exploring private one-to-one tuition, during the day for
+            If you are exploring private one-to-one tuition and mentoring, during the day for
             home-educated and flexi-schooled children or after school, the
             simplest next step is a direct conversation.
           </p>
@@ -144,7 +144,7 @@ export default function ContactPage() {
 
             <div className="min-w-0 rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-sm sm:rounded-[2rem] sm:p-7 md:p-8 lg:hidden">
               <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
-                Private tuition
+                Private tuition and mentoring
               </p>
 
               <p className="mt-3 text-4xl font-semibold text-[#12284C] sm:text-5xl">
@@ -194,7 +194,7 @@ export default function ContactPage() {
           <div className="order-2 hidden min-w-0 space-y-6 lg:block">
             <div className="min-w-0 rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm sm:rounded-[2rem] sm:p-8">
               <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
-                Private tuition
+                Private tuition and mentoring
               </p>
 
               <p className="mt-3 text-4xl font-semibold text-[#12284C] sm:text-5xl">
