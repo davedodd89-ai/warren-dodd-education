@@ -15,11 +15,11 @@ export const metadata: Metadata = {
     template: "%s | Warren Dodd Education",
   },
   description:
-    "Bespoke daytime education for home-educated children and flexi-schoolers.",
+    "Private one-to-one tuition for children aged 8-11, daytime and after school, in Stockport and Cheshire.",
   openGraph: {
     title: "Warren Dodd Education",
     description:
-      "Bespoke daytime education for home-educated children and flexi-schoolers.",
+      "Private one-to-one tuition for children aged 8-11, daytime and after school, in Stockport and Cheshire.",
     url: "https://www.warrendoddeducation.co.uk",
     siteName: "Warren Dodd Education",
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Warren Dodd Education",
     description:
-      "Bespoke daytime education for home-educated children and flexi-schoolers.",
+      "Private one-to-one tuition for children aged 8-11, daytime and after school, in Stockport and Cheshire.",
     images: ["/opengraph-image.png"],
   },
   icons: {

@@ -3,7 +3,7 @@
 export default function ContactPage() {
   const enquiryPrompts = [
     "Your child’s age and year group",
-    "Whether you are home educating or using flexi schooling",
+    "Whether you are home educating, flexi schooling or your child is in school",
     "What kind of support you are looking for",
     "Any current barriers around confidence, motivation or engagement",
     "What you would like your child to gain from the sessions",
@@ -11,7 +11,7 @@ export default function ContactPage() {
 
   const discussionPoints = [
     "Whether the sessions feel like the right fit for your child",
-    "How the regular weekly group sessions work",
+    "How regular one-to-one sessions work, and whether daytime or after school suits best",
     "What kind of support would be most helpful",
     "How confidence, motivation and engagement are currently affecting learning",
     "What a strong next step would look like for your family",
@@ -32,9 +32,9 @@ export default function ContactPage() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-            If you are exploring bespoke daytime education, home education
-            support or flexi schooling support, the simplest next step is a
-            direct conversation.
+            If you are exploring private one-to-one tuition, during the day for
+            home-educated and flexi-schooled children or after school, the
+            simplest next step is a direct conversation.
           </p>
         </div>
 
@@ -144,30 +144,30 @@ export default function ContactPage() {
 
             <div className="min-w-0 rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-sm sm:rounded-[2rem] sm:p-7 md:p-8 lg:hidden">
               <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
-                Weekly place
+                Private tuition
               </p>
 
               <p className="mt-3 text-4xl font-semibold text-[#12284C] sm:text-5xl">
-                £180
+                One-to-one
               </p>
 
               <p className="mt-2 text-base text-slate-700 sm:text-lg">
-                Per weekly daytime session
+                Daytime and after-school sessions
               </p>
 
               <p className="mt-3 text-lg font-semibold text-[#12284C]">
-                A reserved weekly group place
+                A regular weekly session
               </p>
 
               <p className="mt-3 text-sm font-medium uppercase tracking-[0.14em] text-slate-500">
-                3-hour session · maximum 4 children
+                Fees discussed at your free consultation
               </p>
 
               <div className="mt-8 space-y-3 text-sm text-slate-700 sm:text-base">
-                <p>Tuesday afternoons</p>
-                <p>1:00pm - 4:00pm</p>
-                <p>Alderley Edge, Cheshire</p>
-                <p>Beginning September 2026</p>
+                <p>Daytime: home-educated and flexi-schooled children</p>
+                <p>After school: children in school</p>
+                <p>Children aged 8-11</p>
+                <p>Stockport and Cheshire</p>
               </div>
             </div>
 
@@ -184,8 +184,8 @@ export default function ContactPage() {
                   feels like the right fit.
                 </p>
                 <p>
-                  4. If it does, we discuss a regular weekly place from
-                  September 2026.
+                  4. If it does, we agree a regular weekly session, during the
+                  day or after school.
                 </p>
               </div>
             </div>
@@ -194,30 +194,30 @@ export default function ContactPage() {
           <div className="order-2 hidden min-w-0 space-y-6 lg:block">
             <div className="min-w-0 rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm sm:rounded-[2rem] sm:p-8">
               <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
-                Weekly place
+                Private tuition
               </p>
 
               <p className="mt-3 text-4xl font-semibold text-[#12284C] sm:text-5xl">
-                £180
+                One-to-one
               </p>
 
               <p className="mt-2 text-base text-slate-700 sm:text-lg">
-                Per weekly daytime session
+                Daytime and after-school sessions
               </p>
 
               <p className="mt-3 text-lg font-semibold text-[#12284C]">
-                A reserved weekly group place
+                A regular weekly session
               </p>
 
               <p className="mt-3 text-sm font-medium uppercase tracking-[0.14em] text-slate-500">
-                3-hour session · maximum 4 children
+                Fees discussed at your free consultation
               </p>
 
               <div className="mt-8 space-y-3 text-sm text-slate-700 sm:text-base">
-                <p>Tuesday afternoons</p>
-                <p>1:00pm - 4:00pm</p>
-                <p>Alderley Edge, Cheshire</p>
-                <p>Beginning September 2026</p>
+                <p>Daytime: home-educated and flexi-schooled children</p>
+                <p>After school: children in school</p>
+                <p>Children aged 8-11</p>
+                <p>Stockport and Cheshire</p>
               </div>
             </div>
 
@@ -227,16 +227,16 @@ export default function ContactPage() {
               </p>
 
               <p className="mt-4 text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-                This provision is built around a regular weekly group structure,
-                rather than drop-in support. Each child joins the same small
-                group each week so that trust, confidence and meaningful
-                progress can build steadily over time.
+                Tuition is built around a regular weekly one-to-one session,
+                rather than drop-in support. Each child has a consistent slot
+                each week so that trust, confidence and meaningful progress can
+                build steadily over time.
               </p>
 
               <p className="mt-4 text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-                Families are encouraged to get in touch early if they are
-                seriously exploring whether a reserved weekly place could be the
-                right fit from September 2026.
+                I keep a small number of one-to-one places, so families are
+                encouraged to get in touch early. When places are full, I
+                operate a waiting list.
               </p>
             </div>
           </div>

@@ -72,15 +72,15 @@ export default function Page() {
     },
     {
       title: "2. Initial consultation",
-      text: "We arrange a free home visit, video call or phone consultation to talk about your child, their needs and whether the group feels like the right fit.",
+      text: "We arrange a free home visit, video call or phone consultation to talk about your child, their needs and whether one-to-one tuition feels like the right fit.",
     },
     {
       title: "3. First session",
-      text: "Your child attends a first session so we can see whether the setting, group and approach feel right.",
+      text: "Your child has a first session so we can see whether the approach, the pace and the relationship feel right.",
     },
     {
-      title: "4. Reserved weekly place",
-      text: "If it feels like a strong fit, your child has a consistent weekly place from September 2026.",
+      title: "4. Regular weekly session",
+      text: "If it feels like a strong fit, your child has a consistent weekly slot, either during the day or after school.",
     },
   ];
 
@@ -111,7 +111,7 @@ export default function Page() {
     {
       before: "Feels anxious or overwhelmed",
       after:
-        "Feels calmer because the environment is smaller, safer and more personal.",
+        "Feels calmer because the learning is quieter, safer and more personal.",
     },
     {
       before: "Hides confusion",
@@ -157,8 +157,8 @@ export default function Page() {
               variants={itemVariant}
               className="text-xs uppercase tracking-[0.2em] text-slate-500 md:text-sm md:tracking-[0.22em]"
             >
-              Small-group daytime learning for home-educated and flexi-schooled
-              children aged 8-11
+              Private one-to-one tuition for children aged 8-11 - daytime and
+              after school
             </motion.p>
 
             <motion.h1
@@ -173,7 +173,7 @@ export default function Page() {
               variants={itemVariant}
               className="mt-5 max-w-3xl text-lg font-medium leading-8 text-[#12284C] md:text-xl md:leading-9"
             >
-              Small-group daytime learning led by a current primary teacher,
+              Private one-to-one tuition led by a current primary teacher,
               Teaching and Learning Coach and psychology graduate - someone who
               understands how children think, learn and what helps them engage.
             </motion.p>
@@ -210,16 +210,16 @@ export default function Page() {
               className="mt-8 flex flex-wrap gap-2.5"
             >
               <span className="rounded-full border border-sky-300 bg-sky-50 px-3.5 py-2 text-xs text-sky-800 md:text-sm">
-                Tuesday 1:00pm - 4:00pm
+                Daytime sessions
               </span>
               <span className="rounded-full border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs text-emerald-800 md:text-sm">
-                Alderley Edge, Cheshire
+                After-school sessions
               </span>
               <span className="rounded-full border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs text-amber-800 md:text-sm">
-                Maximum 4 children
+                Private one-to-one
               </span>
               <span className="rounded-full border border-rose-300 bg-rose-50 px-3.5 py-2 text-xs text-rose-800 md:text-sm">
-                Weekly from September 2026
+                Stockport and Cheshire
               </span>
             </motion.div>
           </motion.div>
@@ -257,45 +257,46 @@ export default function Page() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
         >
-          <div className="relative overflow-hidden rounded-[1.7rem] border border-[#D8B35B]/50 bg-[#FBFBF9] p-6 shadow-sm">
-            <div
-              className="absolute inset-0 bg-cover bg-center opacity-[0.36]"
-              style={{ backgroundImage: "url('/venue.jpg')" }}
-            />
-            <div className="absolute inset-0 bg-[#FBFBF9]/72" />
+          <div className="rounded-[1.7rem] border border-[#D8B35B]/50 bg-[#FBFBF9] p-6 shadow-sm">
+            <p className="text-xs uppercase tracking-[0.22em] text-slate-500">
+              Private tuition
+            </p>
 
-            <div className="relative">
-              <p className="text-xs uppercase tracking-[0.22em] text-slate-500">
-                Beginning September 2026
-              </p>
+            <h2 className="mt-3 text-[2rem] font-semibold leading-tight text-[#12284C]">
+              Daytime and after-school sessions
+            </h2>
 
-              <h2 className="mt-3 text-[2rem] font-semibold leading-tight text-[#12284C]">
+            <p className="mt-2 text-lg font-medium text-slate-700">
+              Stockport and Cheshire
+            </p>
+
+            <p className="mt-5 text-base leading-8 text-slate-700">
+              A calm, structured and personal one-to-one approach, with a free
+              consultation before starting so we can make sure it feels like
+              the right fit for your child.
+            </p>
+
+            <div className="mt-6 space-y-2">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#12284C]">
                 Daytime sessions
-              </h2>
-
-              <p className="mt-2 text-lg font-medium text-slate-700">
-                Alderley Edge, Cheshire
               </p>
-
-              <p className="mt-5 text-base leading-8 text-slate-700">
-                A calm, structured and personal small-group approach, with a
-                free consultation before joining so we can make sure it feels
-                like the right fit for your child.
-              </p>
-
-              <div className="mt-6 space-y-2">
-                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#12284C]">
-                  Tuesday afternoons. Weekly from September 2026.
-                </p>
-                <p className="text-base font-medium text-slate-700">
-                  1:00pm - 4:00pm
-                </p>
-              </div>
-
-              <p className="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-[#12284C]">
-                Maximum 4 children per session
+              <p className="text-base font-medium text-slate-700">
+                For home-educated and flexi-schooled children
               </p>
             </div>
+
+            <div className="mt-4 space-y-2">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#12284C]">
+                After-school sessions
+              </p>
+              <p className="text-base font-medium text-slate-700">
+                For children in school who need extra support or challenge
+              </p>
+            </div>
+
+            <p className="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-[#12284C]">
+              One-to-one: your child is the only focus
+            </p>
           </div>
 
           <div className="flex h-full flex-col justify-between rounded-[1.7rem] border border-slate-200 bg-white p-6 shadow-sm md:p-7">
@@ -305,9 +306,9 @@ export default function Page() {
               </p>
 
               <p className="mt-4 max-w-[32ch] text-lg leading-8 text-slate-800 md:text-[1.45rem] md:leading-[1.8]">
-                "From day one, our son felt that Mr Dodd was on his side, that
+                “From day one, our son felt that Mr Dodd was on his side, that
                 they were a team, and this created a strong sense of mutual
-                respect that has been invaluable."
+                respect that has been invaluable.”
               </p>
 
               <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#12284C] md:text-xs">
@@ -590,13 +591,13 @@ export default function Page() {
         <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-14">
           <div className="rounded-[1.8rem] border border-[#D8B35B]/40 bg-white p-6 shadow-sm md:p-9">
             <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-              For home-educating families balancing freedom, learning and family
-              life
+              Daytime tuition for home-educating families, after-school tuition
+              for children in school
             </p>
 
             <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-tight text-[#12284C] md:text-4xl">
-              Freedom, flexibility and calm - without having to do every part of
-              it alone.
+              Teaching shaped entirely around your child - at a time that works
+              for your family.
             </h2>
 
             <div className="mt-6 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
@@ -605,26 +606,26 @@ export default function Page() {
                   Many parents choose home education because they want something
                   calmer, more personal and more responsive for their child. But
                   it can also feel like carrying everything alone - balancing
-                  learning, structure, social opportunities and family life at
-                  the same time.
+                  learning, structure and family life at the same time.
                 </p>
 
                 <p className="mt-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
                   Many home-educating families already provide rich, meaningful
                   experiences for their children through everyday life,
                   conversations, walks, creative projects, trips, reading,
-                  outdoor learning and time together. This is not about
-                  replacing what you already do. It is about complementing it -
-                  adding a calm, carefully taught space where your child can
-                  build confidence alongside others, learn to talk and listen in
-                  a group, and continue moving forward in learning.
+                  outdoor learning and time together. Daytime tuition is not
+                  about replacing what you already do. It is about complementing
+                  it - adding calm, carefully taught one-to-one time where your
+                  child can build confidence and keep moving forward in
+                  learning.
                 </p>
 
                 <p className="mt-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-                  Your child gets structured learning, carefully supported peer
-                  interaction and social confidence-building, while you get a
-                  reliable three-hour block each week to work, rest, plan or
-                  focus on other responsibilities.
+                  For children in school, after-school sessions offer something
+                  a busy classroom often cannot: undivided attention, a pace set
+                  by your child, and time to rebuild confidence, close gaps or
+                  stretch further in a space where it is safe to get things
+                  wrong.
                 </p>
 
                 <p className="mt-4 text-base font-semibold leading-7 text-[#12284C] md:text-lg md:leading-8">
@@ -635,15 +636,15 @@ export default function Page() {
 
               <div className="rounded-[1.5rem] bg-[#12284C] p-6 text-white">
                 <p className="text-lg font-semibold leading-7">
-                  A warm, safe and engaging place where children are taught with
+                  A warm, safe and engaging space where children are taught with
                   skill, humour and care.
                 </p>
 
                 <div className="mt-5 grid gap-2 text-sm text-slate-100">
-                  <p>• A reliable 3-hour weekly learning block</p>
-                  <p>• Maximum 4 children per session</p>
-                  <p>• Calm, structured and nurturing environment</p>
-                  <p>• Carefully supported peer interaction</p>
+                  <p>• Private one-to-one sessions</p>
+                  <p>• Daytime sessions for home-educated and flexi-schooled children</p>
+                  <p>• After-school sessions for children in school</p>
+                  <p>• Calm, structured and nurturing approach</p>
                   <p>
                     • Reading, writing, Maths, oracy and wider curriculum
                     learning
@@ -722,7 +723,7 @@ export default function Page() {
             </p>
 
             <p className="mt-4 text-base leading-7 text-slate-800 md:text-xl md:leading-9">
-              "{featuredTestimonial.quote}"
+              “{featuredTestimonial.quote}”
             </p>
 
             <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#12284C] md:text-xs">
@@ -765,7 +766,7 @@ export default function Page() {
                 className="flex h-full flex-col justify-between rounded-[1.5rem] border border-slate-200 bg-[#FBFBF9] p-5 shadow-sm"
               >
                 <p className="text-sm leading-6 text-slate-800 md:text-base md:leading-7">
-                  "{item.quote}"
+                  “{item.quote}”
                 </p>
 
                 <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500 md:text-xs">
@@ -796,13 +797,13 @@ export default function Page() {
         <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-14">
           <div className="rounded-[1.8rem] border border-[#D8B35B]/40 bg-white p-6 shadow-sm md:p-9">
             <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-              Free consultation before joining
+              Free consultation before starting
             </p>
 
             <div className="mt-3 grid gap-6 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
               <div>
                 <h2 className="text-2xl font-semibold tracking-tight text-[#12284C] md:text-4xl">
-                  Before your child joins, we make sure it feels right.
+                  Before your child starts, we make sure it feels right.
                 </h2>
               </div>
 
@@ -816,15 +817,16 @@ export default function Page() {
                 </p>
 
                 <p className="mt-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-                  This also gives us time to think carefully about the group
-                  dynamic, the learning environment and whether your child would
-                  feel safe, comfortable and ready to engage.
+                  This also gives us time to think carefully about the right
+                  starting point, the pace, the kind of support your child
+                  needs, and whether a daytime or after-school session would
+                  suit them best.
                 </p>
 
                 <p className="mt-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
                   If it does not feel like the right fit, I will say so. I would
-                  rather be honest than place a child somewhere that is not
-                  right for them.
+                  rather be honest than offer something that is not right for
+                  your child.
                 </p>
 
                 <p className="mt-4 text-base font-semibold leading-7 text-[#12284C] md:text-lg md:leading-8">
@@ -850,7 +852,7 @@ export default function Page() {
             </p>
 
             <h2 className="mt-3 max-w-3xl text-2xl font-semibold tracking-tight text-[#12284C] md:text-4xl">
-              A clear process before any weekly place is agreed.
+              A clear process before any regular sessions are agreed.
             </h2>
 
             <div className="mt-7 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -870,8 +872,9 @@ export default function Page() {
             </div>
 
             <p className="mt-6 text-base font-semibold text-[#12284C]">
-              Places are limited to four children per session. When full, I
-              operate a waiting list &mdash; I do not expand group size.
+              I keep a small number of one-to-one places so every child gets
+              the time and attention they deserve. When places are full, I
+              operate a waiting list.
             </p>
 
             <div className="mt-7">
@@ -902,39 +905,37 @@ export default function Page() {
             transition={{ duration: 0.6, ease: "easeOut" }}
           >
             <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-              Weekly place
+              Regular sessions
             </p>
 
             <h2 className="mt-3 max-w-3xl text-2xl font-semibold tracking-tight text-[#12284C] md:text-4xl">
-              A reserved weekly place for consistent support, confidence and
+              A regular weekly session for consistent support, confidence and
               progress.
             </h2>
 
             <p className="mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-              A reserved weekly place is £180 for each 3-hour session. This
-              reserves your child’s place in a consistent small group of no more
-              than four children, with careful planning, skilled teaching,
-              supported social learning and a strong focus on confidence,
-              engagement and progress across reading, writing, Maths, oracy and
-              wider curriculum learning.
+              Each child has a consistent weekly one-to-one session, during the
+              day or after school, with careful planning, skilled teaching and a
+              strong focus on confidence, engagement and progress across
+              reading, writing, Maths, oracy and wider curriculum learning.
             </p>
 
             <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
               The value is not only in the teaching time. It is in the
-              consistency, the relationship, the careful group dynamic and the
-              confidence children build through learning alongside others.
-              Parents receive regular communication about how their child is
-              settling, engaging, building confidence and progressing across
-              learning.
+              consistency, the relationship and the confidence children build
+              when learning is shaped entirely around them. Parents receive
+              regular communication about how their child is engaging, building
+              confidence and progressing across learning.
             </p>
 
             <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
               The free consultation comes before any commitment, so we can make
-              sure this is the right fit for your child and your family.
+              sure this is the right fit for your child and your family. Fees
+              and session times are discussed during the consultation.
             </p>
 
             <p className="mt-4 max-w-3xl text-base font-semibold leading-7 text-[#12284C] md:text-lg md:leading-8">
-              It is a committed weekly place, built around relationship, trust
+              It is a committed weekly session, built around relationship, trust
               and purposeful learning.
             </p>
 
@@ -947,69 +948,6 @@ export default function Page() {
               </Link>
             </div>
           </motion.div>
-        </div>
-      </motion.section>
-
-      <motion.section
-        className="border-y border-slate-200 bg-white"
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, amount: 0.15 }}
-        variants={sectionVariant}
-      >
-        <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-14">
-          <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
-            <motion.div
-              initial={{ opacity: 0, y: 18 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.18 }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-            >
-              <div className="overflow-hidden rounded-[1.8rem] border border-slate-200 bg-slate-100 shadow-sm">
-                <img
-                  src="/venue.jpg"
-                  alt="Venue for Warren Dodd Education daytime sessions in Cheshire"
-                  className="h-[260px] w-full object-cover sm:h-[320px] lg:h-[420px]"
-                />
-              </div>
-            </motion.div>
-
-            <motion.div
-              className="flex h-full flex-col justify-center rounded-[1.8rem] border border-[#D8B35B]/40 bg-[#FBFBF9] p-6 shadow-sm md:p-8"
-              initial={{ opacity: 0, y: 18 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.18 }}
-              transition={{ duration: 0.6, ease: "easeOut", delay: 0.06 }}
-            >
-              <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
-                Venue confirmed
-              </p>
-
-              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#12284C] md:text-4xl">
-                Tuesday sessions now have a home.
-              </h2>
-
-              <p className="mt-5 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-                I am pleased to offer a dedicated venue space in Alderley Edge,
-                Cheshire for daytime sessions starting in September 2026.
-              </p>
-
-              <p className="mt-4 text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-                This gives families a clear, consistent place for focused
-                learning each week, while keeping the small-group,
-                relationship-led approach at the heart of everything.
-              </p>
-
-              <div className="mt-7">
-                <Link
-                  href="/contact"
-                  className="inline-flex rounded-full bg-[#12284C] px-7 py-3.5 font-semibold text-white shadow-xl transition hover:-translate-y-0.5"
-                >
-                  Register your interest
-                </Link>
-              </div>
-            </motion.div>
-          </div>
         </div>
       </motion.section>
 

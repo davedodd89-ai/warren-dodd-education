@@ -4,16 +4,16 @@ import SiteHeader from "../SiteHeader";
 export default function WhyPage() {
   const fitCards = [
     {
-      title: "Home education and flexi schooling",
-      text: "This is especially well suited to children who are home educated, or who attend school for most of the week but would benefit from spending part of their week in a more personalised small-group setting. It offers a calm, purposeful and carefully structured space for children who need something more bespoke alongside, or instead of, the usual model.",
+      title: "Home education, flexi schooling and school",
+      text: "Daytime sessions are especially well suited to children who are home educated or flexi-schooled. After-school sessions suit children in school who would benefit from focused one-to-one time alongside their school week. Either way, it offers a calm, purposeful and carefully structured space for children who need something more bespoke alongside, or instead of, the usual model.",
     },
     {
       title: "Neurodivergent children who need to feel understood",
       text: "This can be a particularly strong fit for neurodivergent children who benefit from adults taking the time to understand how they think, feel, communicate and engage. Many children do better when they feel properly known, when expectations are clear, and when the environment is calm, relational and responsive rather than rushed or overwhelming.",
     },
     {
-      title: "Children who benefit from small-group learning",
-      text: "Some children thrive when learning feels more personal. In a smaller group, they are often more willing to speak, ask questions, build confidence and take part fully. The environment allows children to feel known, supported and included, while still benefiting from the motivation and social development that comes from learning alongside others.",
+      title: "Children who benefit from one-to-one learning",
+      text: "Some children thrive when learning feels more personal. One-to-one, they are often more willing to speak, ask questions, admit what they find hard and take part fully. Every session is shaped around them, so they feel known, supported and able to learn at the pace that suits them.",
     },
     {
       title: "Confidence, self-belief and emotional wellbeing",
@@ -79,11 +79,11 @@ export default function WhyPage() {
                 <span className="font-semibold text-[#12284C]">
                   structured part of the week
                 </span>{" "}
-                where children can learn alongside others in a{" "}
+                where children learn through{" "}
                 <span className="font-semibold text-[#12284C]">
-                  small, carefully guided group
+                  one-to-one tuition shaped around them
                 </span>
-                . It brings structure, routine and a sense of shared learning,
+                . It brings structure, routine and focused learning time,
                 without losing the flexibility and individuality that home
                 education allows.
               </p>
@@ -91,7 +91,7 @@ export default function WhyPage() {
               <p>
                 For{" "}
                 <span className="font-semibold text-[#12284C]">
-                  flexi-schooled children
+                  flexi-schooled children and children in school
                 </span>
                 , it offers a more thoughtful, relationship-led alternative to
                 traditional tutoring - a setting where they can slow down,

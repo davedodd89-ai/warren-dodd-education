@@ -193,8 +193,8 @@ export default function TestimonialsPage() {
         </h2>
 
         <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
-          If you are considering daytime education, home education support or
-          flexi-schooling support, the simplest next step is to make an enquiry
+          If you are considering private one-to-one tuition, during the day
+          or after school, the simplest next step is to make an enquiry
           and start a conversation.
         </p>
 
