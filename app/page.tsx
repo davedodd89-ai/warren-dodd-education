@@ -1057,6 +1057,42 @@ export default function Page() {
         </div>
       </motion.section>
 
+      <section className="border-t border-slate-200 bg-white">
+        <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-12">
+          <p className="text-xs uppercase tracking-[0.22em] text-slate-500 md:text-sm">
+            Areas covered
+          </p>
+
+          <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-tight text-[#12284C] md:text-3xl">
+            Private tutor in Stockport, Wilmslow, Alderley Edge, Poynton and
+            across Cheshire.
+          </h2>
+
+          <p className="mt-4 max-w-4xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+            Warm, relationship-led and highly reviewed one-to-one tuition and
+            mentoring for children aged 5-14 - during the day for home-educated
+            and flexi-schooled children, and after school for children in
+            school. High-quality teaching in reading, writing, Maths, confidence
+            and engagement from a current primary teacher, Teaching and Learning
+            Coach and psychology graduate. Families consistently describe their
+            children feeling understood, more confident and genuinely engaged.
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            {["Stockport", "Wilmslow", "Alderley Edge", "Poynton", "Cheshire"].map(
+              (town) => (
+                <span
+                  key={town}
+                  className="rounded-full border border-[#D8B35B]/50 bg-[#FBFBF9] px-4 py-2 text-sm font-medium text-[#12284C]"
+                >
+                  {town}
+                </span>
+              ),
+            )}
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-center px-6 py-7 text-center md:px-10">
           <img
