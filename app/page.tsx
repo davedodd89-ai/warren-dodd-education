@@ -183,6 +183,39 @@ export default function Page() {
               understands how children think, learn and what helps them engage.
             </motion.p>
 
+            <motion.div
+              variants={itemVariant}
+              className="mt-5 max-w-3xl rounded-2xl border-l-4 border-[#D8B35B] bg-white px-5 py-4 shadow-sm"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <p className="text-lg font-semibold text-[#12284C] md:text-xl">
+                  Engaging, warm and relationship-led sessions.
+                </p>
+                <a
+                  href="#reviews"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#12284C] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5"
+                >
+                  See what families say
+                  <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+              <ul className="mt-3 grid gap-x-5 gap-y-1.5 text-sm text-slate-700 sm:grid-cols-2 md:text-base">
+                {[
+                  "Trust and mutual respect",
+                  "Children feeling understood",
+                  "Tailored to each child",
+                  "Confidence growing alongside progress",
+                ].map((point) => (
+                  <li key={point} className="flex items-center gap-2">
+                    <span aria-hidden="true" className="font-bold text-[#B8902F]">
+                      ✓
+                    </span>
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+
             <motion.p
               variants={itemVariant}
               className="mt-4 max-w-3xl text-base font-semibold leading-7 text-[#12284C] md:text-lg md:leading-8"
@@ -400,7 +433,8 @@ export default function Page() {
       </motion.section>
 
       <motion.section
-        className="bg-[#12284C]"
+        id="reviews"
+        className="scroll-mt-24 bg-[#12284C]"
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, amount: 0.1 }}
