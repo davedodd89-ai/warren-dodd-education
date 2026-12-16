@@ -12,6 +12,70 @@ const languages = [
   { code: "pt", label: "Português", short: "PT" },
 ];
 
+// Small drawn flags (emoji flags don't show on Windows computers).
+function Flag({ code, className = "" }: { code: string; className?: string }) {
+  const cls = `inline-block shrink-0 overflow-hidden rounded-[3px] ring-1 ring-black/10 ${className}`;
+  switch (code) {
+    case "en":
+      return (
+        <svg viewBox="0 0 60 30" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="60" height="30" fill="#012169" />
+          <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" />
+          <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" strokeWidth="2.5" />
+          <path d="M30,0 v30 M0,15 h60" stroke="#fff" strokeWidth="10" />
+          <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" />
+        </svg>
+      );
+    case "es":
+      return (
+        <svg viewBox="0 0 3 2" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="3" height="2" fill="#AA151B" />
+          <rect y="0.5" width="3" height="1" fill="#F1BF00" />
+        </svg>
+      );
+    case "fr":
+      return (
+        <svg viewBox="0 0 3 2" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="1" height="2" fill="#002654" />
+          <rect x="1" width="1" height="2" fill="#fff" />
+          <rect x="2" width="1" height="2" fill="#CE1126" />
+        </svg>
+      );
+    case "zh-CN":
+      return (
+        <svg viewBox="0 0 30 20" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="30" height="20" fill="#DE2910" />
+          <polygon
+            fill="#FFDE00"
+            points="5,2 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07"
+          />
+          <circle cx="10" cy="2" r="0.7" fill="#FFDE00" />
+          <circle cx="12" cy="4" r="0.7" fill="#FFDE00" />
+          <circle cx="12" cy="7" r="0.7" fill="#FFDE00" />
+          <circle cx="10" cy="9" r="0.7" fill="#FFDE00" />
+        </svg>
+      );
+    case "de":
+      return (
+        <svg viewBox="0 0 5 3" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="5" height="1" fill="#000" />
+          <rect y="1" width="5" height="1" fill="#DD0000" />
+          <rect y="2" width="5" height="1" fill="#FFCE00" />
+        </svg>
+      );
+    case "pt":
+      return (
+        <svg viewBox="0 0 20 14" className={cls} aria-hidden="true" preserveAspectRatio="none">
+          <rect width="20" height="14" fill="#009C3B" />
+          <polygon points="10,1.7 18.3,7 10,12.3 1.7,7" fill="#FFDF00" />
+          <circle cx="10" cy="7" r="3.4" fill="#002776" />
+        </svg>
+      );
+    default:
+      return null;
+  }
+}
+
 declare global {
   interface Window {
     googleTranslateElementInit?: () => void;
@@ -128,21 +192,11 @@ export default function LanguagePicker({
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className={`inline-flex items-center justify-center gap-1.5 rounded-full border border-[#D8B35B]/40 bg-white font-semibold text-[#12284C] shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition hover:border-[#D8B35B] ${
+        className={`inline-flex items-center justify-center gap-2 rounded-full border border-[#D8B35B]/40 bg-white font-semibold text-[#12284C] shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition hover:border-[#D8B35B] ${
           compact ? "h-10 min-w-10 px-2.5 text-xs" : "h-11 px-4 text-sm"
         }`}
       >
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 24 24"
-          className={compact ? "h-4 w-4" : "h-[18px] w-[18px]"}
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-        >
-          <circle cx="12" cy="12" r="9" />
-          <path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9M12 3c-2.5 2.7-3.8 5.7-3.8 9s1.3 6.3 3.8 9" />
-        </svg>
+        <Flag code={current.code} className={compact ? "h-3.5 w-5" : "h-4 w-6"} />
         <span>{compact || !showFullName ? current.short : current.label}</span>
       </button>
 
@@ -165,7 +219,10 @@ export default function LanguagePicker({
                     : "text-slate-700"
                 }`}
               >
-                <span>{l.label}</span>
+                <span className="flex items-center gap-3">
+                  <Flag code={l.code} className="h-4 w-6" />
+                  {l.label}
+                </span>
                 {l.code === lang && <span className="text-[#C9A04A]">✓</span>}
               </button>
             </li>
