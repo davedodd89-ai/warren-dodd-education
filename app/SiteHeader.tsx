@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import LanguagePicker from "./LanguagePicker";
 
 const navItems = [
   { label: "Who is this for?", href: "/why" },
@@ -33,7 +34,7 @@ export default function SiteHeader() {
             />
           </Link>
 
-          <nav className="flex items-center gap-6 text-sm font-medium text-slate-700">
+          <nav className="flex items-center gap-5 text-sm leading-tight font-medium text-slate-700">
             <Link
               href="/"
               className="inline-flex items-center justify-center rounded-full border border-[#D8B35B]/25 bg-[#FBFBF9] px-4 py-2 text-sm font-semibold text-[#12284C] shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition hover:-translate-y-0.5 hover:border-[#D8B35B]/40"
@@ -54,12 +55,15 @@ export default function SiteHeader() {
             ))}
           </nav>
 
-          <Link
-            href="/contact"
-            className="rounded-full bg-[#12284C] px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5"
-          >
-            Make an Enquiry
-          </Link>
+          <div className="flex items-center gap-3">
+            <LanguagePicker showFullName={false} />
+            <Link
+              href="/contact"
+              className="rounded-full bg-[#12284C] px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5"
+            >
+              Make an Enquiry
+            </Link>
+          </div>
         </div>
 
         {/* Mobile / Tablet */}
@@ -84,13 +88,14 @@ export default function SiteHeader() {
               </Link>
             </div>
 
-            <div className="justify-self-end">
+            <div className="flex items-center gap-1.5 justify-self-end">
+              <LanguagePicker compact />
               <button
                 type="button"
                 aria-label="Toggle menu"
                 aria-expanded={open}
                 onClick={() => setOpen((prev) => !prev)}
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white text-[#12284C]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-[#12284C]"
               >
                 <span className="text-2xl leading-none">
                   {open ? "×" : "☰"}
