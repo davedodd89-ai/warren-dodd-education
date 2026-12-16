@@ -136,6 +136,31 @@ function loadTranslator() {
   document.body.appendChild(s);
 }
 
+function isTranslatedTo(code: string) {
+  const html = document.documentElement;
+  const translated =
+    html.classList.contains("translated-ltr") ||
+    html.classList.contains("translated-rtl");
+  return translated && html.lang.toLowerCase().startsWith(code.slice(0, 2).toLowerCase());
+}
+
+// Tell Google's translator directly which language to use, rather than relying
+// only on the saved cookie. Safari (Mac, iPhone, iPad) often ignores the cookie.
+function applyLanguage(code: string) {
+  let tries = 0;
+  const timer = window.setInterval(() => {
+    tries += 1;
+    if (isTranslatedTo(code) || tries > 60) {
+      window.clearInterval(timer);
+      return;
+    }
+    const combo = document.querySelector<HTMLSelectElement>("select.goog-te-combo");
+    if (combo && combo.options.length > 1) {
+      if (combo.value !== code) combo.value = code;
+      combo.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+  }, 400);
+}
 export default function LanguagePicker({
   compact = false,
   showFullName = true,
@@ -152,7 +177,10 @@ export default function LanguagePicker({
     setLang(current);
     // Only load Google's translator when someone has chosen another language,
     // so the site stays fast for English visitors.
-    if (current !== "en") loadTranslator();
+    if (current !== "en") {
+      loadTranslator();
+      applyLanguage(current);
+    }
   }, []);
 
   useEffect(() => {
@@ -168,7 +196,13 @@ export default function LanguagePicker({
     setOpen(false);
     if (code === lang) return;
     writeLang(code);
-    window.location.reload();
+    if (code === "en") {
+      window.location.reload();
+      return;
+    }
+    setLang(code);
+    loadTranslator();
+    applyLanguage(code);
   };
 
   const current = languages.find((l) => l.code === lang) ?? languages[0];
@@ -192,7 +226,7 @@ export default function LanguagePicker({
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className={`inline-flex items-center justify-center gap-2 rounded-full border border-[#D8B35B]/40 bg-white font-semibold text-[#12284C] shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition hover:border-[#D8B35B] ${
+        className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#D8B35B]/40 bg-white font-semibold text-[#12284C] shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition hover:border-[#D8B35B] ${
           compact ? "h-10 min-w-10 px-2.5 text-xs" : "h-11 px-4 text-sm"
         }`}
       >
